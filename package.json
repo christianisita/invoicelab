@@ -1,0 +1,13 @@
+{
+  "name": "playground-ai",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev": "pnpm run --parallel dev:backend dev:frontend"
+  },
+  "pnpm": {
+    "overrides": {}
+  }
+}
